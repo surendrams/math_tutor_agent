@@ -1,0 +1,7 @@
+google-adk
+pypdf
+scikit-learn
+joblib
+numpy
+python-dotenv
+rich
